@@ -22,11 +22,12 @@ steps:
   - --runtime=$_FUNCTION_RUNTIME
   - --project=$_FUNCTION_PROJECT
   - --entry-point=$_ENTRY_POINT
+  - --allow-unauthenticated
   id: DEPLOY
 
 substitutions:
-    _FUNCTION_PROJECT : astahov-prod
+    _FUNCTION_PROJECT : prod-373211
     _FUNCTION_NAME    : my-nodejs-app
     _FUNCTION_REGION  : northamerica-northeast1
-    _FUNCTION_RUNTIME : nodejs14
+    _FUNCTION_RUNTIME : nodejs26
     _ENTRY_POINT      : helloWorld
